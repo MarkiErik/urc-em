@@ -1,5 +1,5 @@
 import { Homepage } from '~/pages/homepage/Homepage'
-import type { Route } from './+types/home'
+import type { Route } from './+types/Home'
 
 export const links = () => [
   {
